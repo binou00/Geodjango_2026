@@ -1,0 +1,17 @@
+﻿{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "batisteo.vscode-django",
+    "wholroyd.jinja",
+    "ms-ossdata.vscode-pgsql",
+    "qwtel.sqlite-viewer",
+    "charliermarsh.ruff",
+    "mikestead.dotenv",
+    "usernamehw.errorlens",
+    "esbenp.prettier-vscode",
+    "formulahendry.auto-rename-tag",
+    "ecmel.vscode-html-css"
+  ]
+}

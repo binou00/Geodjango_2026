@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %} <title>Formulaire de creation d'un etablissement</title>{% endblock%}
+
+{% load static %}
+
+{% block content %}
+    <div class="container">
+        <h1>Creer un etablissement</h1>
+        <form method="post" class="form">
+           {% csrf_token %}
+           {{form}}
+
+
+           <button type="submit" class="btn btn-primary">Creer</button>
+        </form>
+
+
+
+
+    </div>
+{% endblock %}
