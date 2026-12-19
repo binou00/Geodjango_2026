@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% load leaflet_tags %}
+{% load static %}
+
+{% block title %}<title>Carte des etablissements</title>{% endblock %}
+
+{% block head %}
+    {% leaflet_css %}
+    {% leaflet_js %}
+    <script>
+        const GEOJSON_URL = "{% url 'geojson_data' %}";
+    </script>
+    <script src="{% static 'js/map.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+    <div class="container container-carte">
+        <h1>Carte des etablissements de sante de Thies</h1>
+        <button onclick="history.back()" class="btn-retour">
+            ← Retour
+        </button>
+        {% leaflet_map "carte_thies" %}
+    </div>
+{% endblock %}

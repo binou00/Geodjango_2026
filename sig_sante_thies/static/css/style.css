@@ -94,3 +94,73 @@
     text-decoration: none;
     font-weight: bold;
 }
+/* BOUTON RETOUR */
+.btn-retour {
+    background: #087F8C;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin: 10px 0 20px 0;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.btn-retour:hover {
+    background: #123B52;
+}
+
+/* CARTE */
+.container-carte {
+    max-width: 1200px;
+}
+
+#carte_thies {
+    height: 600px;
+    border-radius: 10px;
+}
+
+/* La carte ne doit pas hériter du style des listes */
+.leaflet-container li,
+.leaflet-container li:hover {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    transform: none;
+    box-shadow: none;
+}
+
+/* LEGENDE */
+.legend {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    font-size: 13px;
+    line-height: 22px;
+}
+
+.legend h4 {
+    font-size: 14px;
+    margin: 0 0 6px 0;
+    color: #123B52;
+}
+
+.legend-point {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+    border: 1px solid black;
+}
+
+.legend-commune {
+    display: inline-block;
+    width: 14px;
+    height: 10px;
+    margin-right: 6px;
+    border: 2px solid #123B52;
+    background: rgba(8, 127, 140, 0.15);
+}

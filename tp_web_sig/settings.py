@@ -55,6 +55,7 @@ INSTALLED_APPS = [
     "sig_sante_thies",
     "django_bootstrap5",
     "django_extensions",
+    "leaflet",  # Pour l'affichage de cartes interactives avec Leaflet
 ]
 
 MIDDLEWARE = [
@@ -147,3 +148,27 @@ MAILERS = {
         "BACKEND": "django.core.mail.backends.console.EmailBackend",
     },
 }
+
+
+# Configuration de la carte Leaflet (django-leaflet)
+LEAFLET_CONFIG = {
+    "SPATIAL_EXTENT": (-11, 11, -18.5, 18),  # (max_longitude, min_latitude, min_longitude, max_latitude)
+    "FORCE_IMAGE_PATH": True,
+    "MINIMAP": False,
+    "TILES": [
+        ("OpenStreetMap", "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+         {"maxZoom": 19, "attribution": '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}),
+        ("OpenTopoMap", "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+         {"maxZoom": 17, "attribution": "Map data: &copy; OpenStreetMap contributors"}),
+        ("ESRI Satellite", "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+         {"maxZoom": 18, "attribution": "Tiles &copy; Esri"}),
+    ],
+    "DEFAULT_CENTER": (14.8, -16.9),
+    "DEFAULT_ZOOM": 9,
+    "DEFAULT_PRECISION": 6,
+    "NO_GLOBALS": True,
+    "RESET_VIEW": False,
+}
+
+# Permet aux fonds de carte (OpenStreetMap) de savoir d'où vient la demande
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"

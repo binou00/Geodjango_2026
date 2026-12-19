@@ -1,22 +1,18 @@
 {% extends 'base.html' %}
 {% load static %}
 
-
 {% block title %}<title>SIG SANTE THIES</title>{% endblock %}
 
 {% block content %}
-
     <nav class="navbar">
         <ul>
-            <li> <a href="{% url 'etablissement_list' %}">Liste des Etablissements</a></li>
-
+            <li><a href="{% url 'etablissement_list' %}">Liste des Etablissements</a></li>
+            <li><a href="{% url 'creer_etablissement' %}">Creer un Etablissement</a></li>
+            <li><a href="{% url 'carte' %}">Voir la carte</a></li>
         </ul>
-
     </nav>
 
     <h1>Bienvenue sur le SIG SANTE THIES</h1>
     <p>Explorer notre carte interactive pour decouvrir les etablissements de sante de Thies</p>
-    <img src="{% static 'images/logo_uidt.png'  %}" alt="logo uidt" class="image">
-
+    <img src="{% static 'images/logo_uidt.png' %}" alt="logo uidt" class="image">
 {% endblock %}
-
